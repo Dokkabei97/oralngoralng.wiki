@@ -11,7 +11,7 @@
 찾아보니 Kotest를 실행하기 위해서는 플러그인이 필요했습니다.   
 인텔리제이 플러그인에서 Kotest 플러그인을 추가하면 아래 사진과 같이 실행 버튼이 생기고 실행이 됩니다. 
 
-![](https://postfiles.pstatic.net/MjAyMjA1MjNfMjc2/MDAxNjUzMzEzMzYxMjIx.8wJE5JpDp9cB9riTTzylyZfJgpIjVGClWTJqoj9omUog.dXJnOOZZP2A10L_tnos7SjikeCfcRpBaCIIGE-F8yAEg.PNG.wkdrn970/%EC%BA%A1%EC%B2%98.PNG?type=w966)
+![](https://velog.velcdn.com/images/dokkabei97/post/36777ab9-820a-46a8-9e9e-bb08e7730012/image.PNG)
 
 ---
 
