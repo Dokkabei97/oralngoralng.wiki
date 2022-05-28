@@ -33,4 +33,4 @@ extra["kotlin-coroutines.version"] = "1.6.1"
 - https://techblog.woowahan.com/5825/
 - https://github.com/kotest/kotest/issues/2666
 
-이 이슈는 제 [네이버 기술블로그](https://blog.naver.com/wkdrn970/222743629055)에도 포스팅 하였습니다.
+이 이슈는 제 [기술블로그 velog](https://velog.io/@dokkabei97/Kotest-ClassNotFoundException)에도 포스팅 하였습니다.
