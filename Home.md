@@ -7,4 +7,4 @@
 ----
 
 - 기타
- - 참고한 책
+    - [참고한 책](https://github.com/Dokkabei97/oralngoralng/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EC%A7%84%ED%96%89-%ED%95%98%EB%A9%B4%EC%84%9C-%EB%B3%B8-%EC%B1%85)
